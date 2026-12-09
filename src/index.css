@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Sciqus Brand Plum / Purple Palette */
+  --color-sciqus-50: #fbf5fd;
+  --color-sciqus-100: #f4e6f9;
+  --color-sciqus-200: #e9ccf3;
+  --color-sciqus-300: #d8a3ea;
+  --color-sciqus-400: #be6ddc;
+  --color-sciqus-500: #9f42c4;
+  --color-sciqus-600: #7f28a3;
+  --color-sciqus-700: #5b1d6e;
+  --color-sciqus-800: #4c1a5c;
+  --color-sciqus-900: #3d1649;
+  --color-sciqus-950: #260830;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
