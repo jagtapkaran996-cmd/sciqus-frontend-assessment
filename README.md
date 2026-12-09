@@ -1,40 +1,40 @@
 # Sciqus Innovation Hub
 
-**Sciqus Infotech Pvt. Ltd. – Internship Technical Assessment**
+## Sciqus Infotech Pvt. Ltd. - Internship Technical Assessment
 
-Sciqus Innovation Hub is a responsive web portal developed as part of the Sciqus Infotech internship technical assessment. The project demonstrates frontend development skills using React.js, JavaScript, Vite, and Tailwind CSS.
+Sciqus Innovation Hub is an interactive website that has been created for the purpose of Sciqus Infotech Pvt. Ltd. Internship Technical Assessment. This website showcases Frontend Development skills with the use of React.js, JavaScript, Vite, and Tailwind CSS.
 
-The application provides a modern desktop and mobile experience through six structured assessment containers, interactive components, responsive navigation, and accessible user interactions.
+The website offers a contemporary desktop and mobile interface with the help of 6 well-structured containers for assessment.
 
-## Project Overview
+## Project Description
 
-The project consists of six mandatory containers:
+The project is made up of six required containers:
 
-1. **Featured Visual Showcase:** Automatic and manual image carousel with indicators, captions, navigation arrows, and touch support.
-2. **Innovation Overview:** Editorial content section with highlights and summary metrics.
-3. **Solution Gallery:** Interactive image slider with navigation controls, counter, and captions.
-4. **Engineering Standards:** Static section presenting engineering principles and development standards.
-5. **Interactive Action Center:** Explore Services and Contact Us buttons with interactive feedback.
-6. **Dynamic Product Stream:** Interactive slider with autoplay, play/pause controls, and pagination dots.
+1. **Featured Visual Carousel:** Automatic and manually scrollable images, along with indicators, descriptions, navigation arrows, and touch support.
+2. **Innovation Summary:** Editorial content container with highlights and summary data points.
+3. **Solution Gallery:** Image slider component that comes with navigation options, counter, and descriptions.
+4. **Engineering Standards:** Static section for presenting engineering concepts and standards.
+5. **Interactive Action Center:** Explore Services and Contact Us buttons along with interactive feedback elements.
+6. **Dynamic Product Slider:** Interactive slider component with automatic slideshow, play/pause, and pagination dots.
 
-The application also includes a sticky header, desktop sidebar, mobile navigation drawer, and section-based navigation using IntersectionObserver.
+This application incorporates such design elements as a sticky header, desktop sidebar, mobile navigation drawer, and IntersectionObserver-based section navigation.
 
-## Responsive Design
+## Responsiveness
 
-- **Desktop:** Sticky header, sidebar navigation, and structured 12-column layout.
-- **Tablet:** Responsive header, collapsible navigation, and two-column content grid.
-- **Mobile:** Hamburger menu, slide-out navigation drawer, and single-column layout.
+- **Desktop**: Sticky header, sidebar navigation, and 12-column layout.
+- **Tablet**: Responsive header, collapsed navigation, and two-columns content.
+- **Mobile**: Navigation hamburger menu, sliding navigation drawer, and one-column layout.
 
-## Accessibility and User Experience
+## Accessibility and UX
 
 - Semantic HTML structure.
-- ARIA labels and roles for interactive components.
+- ARIA labels and roles for the interactive components.
 - Keyboard navigation for carousels.
 - Visible focus indicators.
-- Screen-reader status announcements.
-- Support for reduced-motion preferences.
+- Status announcements for screen readers.
+- Motion reduction support.
 
-## Technologies Used
+## Technologies
 
 - React 19
 - JavaScript and JSX
@@ -42,10 +42,10 @@ The application also includes a sticky header, desktop sidebar, mobile navigatio
 - Vite 8
 - Oxlint
 
-## Testing and Validation
+## Tests and Validation
 
-- Production build successfully completed using `npm run build`.
-- Code linting completed using `npm run lint`, with zero warnings and zero errors.
+- Production build successfully performed using `npm run build` command.
+- Linting of the code successfully performed using `npm run lint`, with zero warnings and zero errors.
 
 ## Project Submission
 
