@@ -1,17 +1,17 @@
 # Sciqus Innovation Hub
 
-Sciqus Infotech Frontend Assessment — a responsive web portal built with React, Vite, and Tailwind CSS. It demonstrates a desktop and mobile experience for six structured assessment containers.
+Sciqus Infotech Pvt. Ltd. – Frontend Developer Internship Technical Assessment. Sciqus Innovation Hub is a responsive web portal built with React, Vite, and Tailwind CSS. It demonstrates a desktop and mobile experience for six structured assessment containers.
 
 ## Project Overview
 
-Sciqus Innovation Hub is a frontend assessment project showcasing a layout shell with a sticky header, a desktop sidebar, a mobile slide-out navigation drawer, and a content grid composed of six mandatory containers:
+Sciqus Innovation Hub is a frontend assessment project. The page is a layout shell with a sticky header, a desktop sidebar, a mobile slide-out navigation drawer, and a content grid composed of six mandatory containers:
 
-1. **Featured Visual Showcase (Container 1)** — auto/manual image carousel with indicators, captions, Previous/Next arrows, slide dots, and native touch scroll-snap.
-2. **Innovation Overview (Container 2)** — editorial text block with highlights and summary metrics.
-3. **Solution Gallery Slider (Container 3)** — arrow-navigated image slider with counter and caption.
-4. **Engineering Standards (Container 4)** — static gradient panel with an engineering-principles grid.
-5. **Interactive Action Center (Container 5)** — dual action buttons (Explore Services / Contact Us) with live state feedback.
-6. **Dynamic Product Stream (Container 6)** — interactive slider with autoplay, play/pause control, and pagination dots.
+1. **Container 1: Featured Visual Showcase** — auto/manual image carousel with indicators, captions, Previous/Next arrows, slide dots, and native touch scroll-snap.
+2. **Container 2: Innovation Overview** — editorial text block with highlights and summary metrics.
+3. **Container 3: Solution Gallery** — arrow-navigated image slider with counter and caption.
+4. **Container 4: Engineering Standards** — static gradient panel with an engineering-principles grid.
+5. **Container 5: Interactive Action Center** — dual action buttons (Explore Services / Contact Us) with live state feedback.
+6. **Container 6: Dynamic Product Stream** — interactive slider with autoplay, play/pause control, and pagination dots.
 
 Container navigation is driven by an `IntersectionObserver` that tracks which section is in view and syncs the header, sidebar, and drawer.
 
@@ -24,18 +24,11 @@ Container navigation is driven by an `IntersectionObserver` that tracks which se
 - Respects `prefers-reduced-motion`
 - Custom Sciqus brand palette via Tailwind CSS theme tokens
 
-## Technologies
+## Responsive Behavior
 
-- React 19 (with React StrictMode)
-- Vite 8 (build tooling)
-- Tailwind CSS 4 (via `@tailwindcss/vite` plugin)
-- Oxlint (linting)
-
-## Responsiveness
-
-- **Desktop (lg: 1200px+):** 12-column grid; sidebar rail (72px) is visible.
-- **Tablet (md: 768–1199px):** 2-column grid; sidebar collapses into a mobile drawer triggered by the hamburger menu.
-- **Mobile (<768px):** single-column grid; sidebar replaced by a slide-out `<dialog>` drawer.
+- **Desktop (lg: 1200px+):** sticky header, visible sidebar (72px), structured 12-column layout.
+- **Tablet (md: 768–1199px):** responsive header, sidebar collapses into a mobile drawer triggered by the hamburger menu, 2-column grid.
+- **Mobile (<768px):** responsive header, hamburger menu, navigation drawer, single-column layout.
 
 ## Accessibility
 
@@ -46,13 +39,22 @@ Container navigation is driven by an `IntersectionObserver` that tracks which se
 - `sr-only` status announcements for carousel changes
 - `prefers-reduced-motion` honored across the app
 
-## Project Folder Structure
+## Technologies
+
+- React 19 (with React StrictMode)
+- JavaScript (React with JSX)
+- Tailwind CSS 4 (via `@tailwindcss/vite` plugin)
+- Vite 8 (build tooling)
+- Oxlint (linting)
+
+## Folder Structure
 
 ```
 sciqus-frontend-assessment/
 ├── index.html                  # HTML shell (fonts, favicon, viewport)
 ├── vite.config.js              # Vite + React + Tailwind plugins
 ├── package.json
+├── package-lock.json
 ├── README.md
 ├── public/                     # favicon.svg, icons.svg
 └── src/
@@ -92,18 +94,14 @@ sciqus-frontend-assessment/
 | `npm run preview` | Serve the production build locally |
 | `npm run lint` | Run Oxlint |
 
-## Production Build
-
-`npm run build` produces minified, content-hashed assets in `dist/` (JS, CSS, images) with a minified `index.html`.
-
 ## Screenshots
 
 > Placeholder — add screenshots of the desktop, tablet, and mobile views here.
 
 - Desktop view
 - Tablet view
-- Mobile view (with drawer open)
+- Mobile view
 
-## GitHub Repository
+## License
 
-This project is a local submission. To use it with GitHub, create a repository and push the project files (excluding `node_modules` and `dist`). See `.gitignore` for exclusions.
+This project is for the Sciqus Infotech Frontend Developer Internship Technical Assessment.
