@@ -1,107 +1,55 @@
 # Sciqus Innovation Hub
 
-Sciqus Infotech Pvt. Ltd. – Frontend Developer Internship Technical Assessment. Sciqus Innovation Hub is a responsive web portal built with React, Vite, and Tailwind CSS. It demonstrates a desktop and mobile experience for six structured assessment containers.
+**Sciqus Infotech Pvt. Ltd. – Internship Technical Assessment**
+
+Sciqus Innovation Hub is a responsive web portal developed as part of the Sciqus Infotech internship technical assessment. The project demonstrates frontend development skills using React.js, JavaScript, Vite, and Tailwind CSS.
+
+The application provides a modern desktop and mobile experience through six structured assessment containers, interactive components, responsive navigation, and accessible user interactions.
 
 ## Project Overview
 
-Sciqus Innovation Hub is a frontend assessment project. The page is a layout shell with a sticky header, a desktop sidebar, a mobile slide-out navigation drawer, and a content grid composed of six mandatory containers:
+The project consists of six mandatory containers:
 
-1. **Container 1: Featured Visual Showcase** — auto/manual image carousel with indicators, captions, Previous/Next arrows, slide dots, and native touch scroll-snap.
-2. **Container 2: Innovation Overview** — editorial text block with highlights and summary metrics.
-3. **Container 3: Solution Gallery** — arrow-navigated image slider with counter and caption.
-4. **Container 4: Engineering Standards** — static gradient panel with an engineering-principles grid.
-5. **Container 5: Interactive Action Center** — dual action buttons (Explore Services / Contact Us) with live state feedback.
-6. **Container 6: Dynamic Product Stream** — interactive slider with autoplay, play/pause control, and pagination dots.
+1. **Featured Visual Showcase:** Automatic and manual image carousel with indicators, captions, navigation arrows, and touch support.
+2. **Innovation Overview:** Editorial content section with highlights and summary metrics.
+3. **Solution Gallery:** Interactive image slider with navigation controls, counter, and captions.
+4. **Engineering Standards:** Static section presenting engineering principles and development standards.
+5. **Interactive Action Center:** Explore Services and Contact Us buttons with interactive feedback.
+6. **Dynamic Product Stream:** Interactive slider with autoplay, play/pause controls, and pagination dots.
 
-Container navigation is driven by an `IntersectionObserver` that tracks which section is in view and syncs the header, sidebar, and drawer.
+The application also includes a sticky header, desktop sidebar, mobile navigation drawer, and section-based navigation using IntersectionObserver.
 
-## Features
+## Responsive Design
 
-- Responsive layout: desktop (12-column grid), tablet (2-column), mobile (single column)
-- Six interactive containers, each with keyboard, focus, and pointer support
-- Accessible carousel controls (arrow keys, buttons, live status announcements)
-- Pause/resume autoplay where applicable
-- Respects `prefers-reduced-motion`
-- Custom Sciqus brand palette via Tailwind CSS theme tokens
+- **Desktop:** Sticky header, sidebar navigation, and structured 12-column layout.
+- **Tablet:** Responsive header, collapsible navigation, and two-column content grid.
+- **Mobile:** Hamburger menu, slide-out navigation drawer, and single-column layout.
 
-## Responsive Behavior
+## Accessibility and User Experience
 
-- **Desktop (lg: 1200px+):** sticky header, visible sidebar (72px), structured 12-column layout.
-- **Tablet (md: 768–1199px):** responsive header, sidebar collapses into a mobile drawer triggered by the hamburger menu, 2-column grid.
-- **Mobile (<768px):** responsive header, hamburger menu, navigation drawer, single-column layout.
+- Semantic HTML structure.
+- ARIA labels and roles for interactive components.
+- Keyboard navigation for carousels.
+- Visible focus indicators.
+- Screen-reader status announcements.
+- Support for reduced-motion preferences.
 
-## Accessibility
+## Technologies Used
 
-- Semantic HTML landmarks (`header`, `aside`, `main`, `section`, `nav`, `ul`, `dl`)
-- ARIA roles/labels on all carousels and regions
-- Keyboard navigation: ArrowLeft/ArrowRight for carousels; focus-visible outlines on all interactive elements
-- `aria-current` on active navigation and slide dots
-- `sr-only` status announcements for carousel changes
-- `prefers-reduced-motion` honored across the app
+- React 19
+- JavaScript and JSX
+- Tailwind CSS 4
+- Vite 8
+- Oxlint
 
-## Technologies
+## Testing and Validation
 
-- React 19 (with React StrictMode)
-- JavaScript (React with JSX)
-- Tailwind CSS 4 (via `@tailwindcss/vite` plugin)
-- Vite 8 (build tooling)
-- Oxlint (linting)
+- Production build successfully completed using `npm run build`.
+- Code linting completed using `npm run lint`, with zero warnings and zero errors.
 
-## Folder Structure
+## Project Submission
 
-```
-sciqus-frontend-assessment/
-├── index.html                  # HTML shell (fonts, favicon, viewport)
-├── vite.config.js              # Vite + React + Tailwind plugins
-├── package.json
-├── package-lock.json
-├── README.md
-├── public/                     # favicon.svg, icons.svg
-└── src/
-    ├── App.jsx                 # main layout + container grid
-    ├── main.jsx                # entry point
-    ├── index.css               # Tailwind theme tokens
-    ├── data/contentData.js     # centralized content/config data
-    ├── assets/carousel/        # slide images
-    └── components/
-        ├── containers/         # Container1–6, ContainerCard
-        ├── layout/             # AppShell, Header, Sidebar, MobileDrawer, SidebarNav
-        └── ui/                 # Icon
-```
+**GitHub Repository:**  
+https://github.com/jagtapkaran996-cmd/sciqus-frontend-assessment
 
-## Installation and Setup
-
-1. Ensure Node.js (LTS) is installed.
-2. Clone or copy the project folder.
-3. Install dependencies:
-
-   ```bash
-   npm install
-   ```
-
-4. Start the development server:
-
-   ```bash
-   npm run dev
-   ```
-
-## Commands
-
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start Vite dev server with HMR |
-| `npm run build` | Create production build in `dist/` |
-| `npm run preview` | Serve the production build locally |
-| `npm run lint` | Run Oxlint |
-
-## Screenshots
-
-> Placeholder — add screenshots of the desktop, tablet, and mobile views here.
-
-- Desktop view
-- Tablet view
-- Mobile view
-
-## License
-
-This project is for the Sciqus Infotech Frontend Developer Internship Technical Assessment.
+**Note:** This repository documents the completed frontend implementation. Backend and mobile application work should be documented separately only if those implementations have actually been completed.
