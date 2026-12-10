@@ -53,3 +53,18 @@ This application incorporates such design elements as a sticky header, desktop s
 https://github.com/jagtapkaran996-cmd/sciqus-frontend-assessment
 
 **Note:** This repository documents the completed frontend implementation. Backend and mobile application work should be documented separately only if those implementations have actually been completed.
+
+## Mobile Application (mobile-app/)
+
+To fulfill **Part 2: Mobile Application Design**, this repository includes a standalone **React Native (Expo SDK 58)** mobile application inside /mobile-app replicating the exact Sciqus brand palette, typography, and all six interactive containers for Android and iOS:
+
+- **Mobile Navigation:** Sticky header with slide-out navigation drawer and compact 6-tab bottom bar.
+- **Touch-Optimized Containers:** Native swipeable carousels, vector artwork, spring animations, interactive service/contact modals, and category-filtered product streams.
+
+### Running the Mobile App Locally
+
+```bash
+cd mobile-app
+npm install
+npx expo start
+```

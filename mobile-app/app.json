@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Sciqus Innovation Hub",
+    "slug": "sciqus-mobile-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#fbf5fd"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sciqus.innovationhub"
+    },
+    "android": {
+      "package": "com.sciqus.innovationhub",
+      "adaptiveIcon": {
+        "backgroundColor": "#5b1d6e",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
