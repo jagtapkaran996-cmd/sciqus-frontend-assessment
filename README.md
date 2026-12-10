@@ -52,7 +52,6 @@ This application incorporates such design elements as a sticky header, desktop s
 **GitHub Repository:**  
 https://github.com/jagtapkaran996-cmd/sciqus-frontend-assessment
 
-**Note:** This repository documents the completed frontend implementation. Backend and mobile application work should be documented separately only if those implementations have actually been completed.
 
 ## Mobile Application (mobile-app/)
 
